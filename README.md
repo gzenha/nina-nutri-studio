@@ -55,27 +55,23 @@ The application provides branded layouts, internal navigation, illustrated recip
 
 ## Product gallery | Galeria do produto
 
-Capturas de demonstração com dados fictícios. A galeria será exibida após a inclusão dos arquivos em `imagens/` e a autorização de divulgação da marca.
+Capturas de demonstração com dados fictícios. / Screenshots using fictional demonstration data.
 
-<details>
-<summary>Interface e guia alimentar | Application and interactive guide</summary>
+### Interface do aplicativo | Desktop application
 
-![Interface do aplicativo](imagens/01-aplicativo.png)
+![Interface do Nina Nutri Studio](01-aplicativo.png)
 
-![Guia alimentar interativo](imagens/02-guia-alimentar.png)
+### Guia alimentar interativo | Interactive meal plan
 
-</details>
+![Guia alimentar interativo](02-guia-alimentar.png)
 
-<details>
-<summary>Receitas e compras | Recipes and shopping</summary>
+### Biblioteca de imagens | Recipe image library
 
-![Biblioteca de imagens](imagens/03-biblioteca-de-imagens.png)
+![Biblioteca de imagens](03-biblioteca-de-imagens.png)
 
 | Receita ilustrada / Illustrated recipe | Lista de compras / Shopping checklist |
 | --- | --- |
-| ![Receita](imagens/04-receita-ilustrada.png) | ![Checklist](imagens/05-checklist.png) |
-
-</details>
+| ![Receita ilustrada](04-receita-ilustrada.png) | ![Checklist interativo](05-checklist.png) |
 
 ## Release status
 
