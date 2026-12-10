@@ -55,7 +55,27 @@ The application provides branded layouts, internal navigation, illustrated recip
 
 ## Product gallery | Galeria do produto
 
-Planned gallery: application interface, interactive guide, recipe image management, illustrated recipe and shopping checklist. Screenshots use fictional demonstration data and will be added separately following privacy and branding review.
+Capturas de demonstração com dados fictícios. A galeria será exibida após a inclusão dos arquivos em `imagens/` e a autorização de divulgação da marca.
+
+<details>
+<summary>Interface e guia alimentar | Application and interactive guide</summary>
+
+![Interface do aplicativo](imagens/01-aplicativo.png)
+
+![Guia alimentar interativo](imagens/02-guia-alimentar.png)
+
+</details>
+
+<details>
+<summary>Receitas e compras | Recipes and shopping</summary>
+
+![Biblioteca de imagens](imagens/03-biblioteca-de-imagens.png)
+
+| Receita ilustrada / Illustrated recipe | Lista de compras / Shopping checklist |
+| --- | --- |
+| ![Receita](imagens/04-receita-ilustrada.png) | ![Checklist](imagens/05-checklist.png) |
+
+</details>
 
 ## Release status
 
